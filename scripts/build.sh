@@ -36,7 +36,8 @@ pip list
 if [[ -n ${UPDATE_CONTENT} ]]; then
     mkdir -p ${TMP_DIR} && cd ${TMP_DIR} || exit 1
     REPO_NAME="api-examples"
-    BRANCH_NAME="main"
+    # TEMPORARY (SOF-8142): build Netlify preview from api-examples feature/SOF-8142; close PR / revert before merge
+    BRANCH_NAME="feature/SOF-8142"
 
     # Always clone fresh to avoid stale cached state
     rm -rf "${REPO_NAME}"
